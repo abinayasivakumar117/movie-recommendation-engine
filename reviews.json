@@ -1,0 +1,26 @@
+[
+  {
+    "name": "JAI",
+    "movie": "Leo",
+    "rating": 7.0,
+    "review": "THE FLIM EAS NICE AND TWISTED"
+  },
+  {
+    "name": "JAI",
+    "movie": "Leo",
+    "rating": 5.0,
+    "review": "I LIKE THIS"
+  },
+  {
+    "name": "JAI",
+    "movie": "Made in Korea",
+    "rating": 4,
+    "review": "I REALLY LIKED"
+  },
+  {
+    "name": "JAI",
+    "movie": "Made in Korea",
+    "rating": 3,
+    "review": "I REALLY LIKED"
+  }
+]
